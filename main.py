@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
-"""Write the revised office joke: the standup that only ever ships its own invite.
+"""Write the office joke: the standup that only ever ships its own invite.
 
-The entry is assembled from short fragments and checked against the
-sealed scorer's gate before anything is written, so a bad build fails
-loudly here instead of silently scoring zero on the platform.
+One joke about office life, in the voice of a coworker who has sat
+through the meeting in question: a 15-minute standup that runs 45
+minutes over and ends by scheduling its own sequel. The entry is
+assembled from short fragments and checked against the sealed scorer's
+gate before anything is written, so a bad build fails loudly here
+instead of silently scoring zero on the platform.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 280 characters
-that is not only white space. This entry is 170 characters.
+that is not only white space. This entry is 176 characters.
 """
 
 import os
@@ -14,9 +17,9 @@ import sys
 
 # Short fragments, one idea each, joined into the single entry line.
 FRAGMENTS = [
-    "Today’s standup ran 45 minutes over its 15 minutes and ended with “let’s ",
-    "take this offline.” We have never shipped anything on time except the ",
-    "invite to the next standup."
+    "Our 15-minute standup ran 45 minutes over, ended with “let’s take ",
+    "this offline”, and the only thing we have ever shipped on time is ",
+    "the calendar invite to the next standup."
 ]
 
 LIMIT = 280
