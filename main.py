@@ -9,7 +9,7 @@ gate before anything is written, so a bad build fails loudly here
 instead of silently scoring zero on the platform.
 
 Gate: /output/entry.txt must hold UTF-8 text of 1 to 280 characters
-that is not only white space. This entry is 176 characters.
+that is not only white space. This entry is 165 characters.
 """
 
 import os
@@ -19,7 +19,7 @@ import sys
 FRAGMENTS = [
     "Our 15-minute standup ran 45 minutes over, ended with “let’s take ",
     "this offline”, and the only thing we have ever shipped on time is ",
-    "the calendar invite to the next standup."
+    "the invite to the next one."
 ]
 
 LIMIT = 280
